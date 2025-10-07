@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Broaster — AI Roast Bot 🔥</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/app.css">
+  <meta name="description" content="Broaster — AI Roast Bot. Scrie ceva și primește un roast hardcore dar funny.">
+</head>
+<body>
+  <main class="wrap">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">🤖</div>
+        <div>
+          <h1>PinguRoaster</h1>
+          <p class="tag">AI Roast Bot — te face praf cu stil</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#" id="shareBtn">Share</a>
+        <a href="#" id="copyLinkBtn">Copy link</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h2>Spune ceva. Apasă <span class="accent">Roast Me</span>. Ți-l servesc cu sarcasm.</h2>
+
+      <div class="card">
+        <textarea id="prompt" placeholder="Ex: 'Spune-mi ceva despre mine' — sau scrie ceva cu care vrei să fii rostit..." rows="4" autofocus></textarea>
+
+        <div class="controls">
+          <div class="toggles">
+            <div class="toggleRow">
+              <span class="toggleLabelMain">Normal Mode</span>
+              <label class="toggle">
+                <input type="checkbox" id="hardToggle">
+                <span class="slider"></span>
+              </label>
+              <span class="toggleLabelRight">Hard Mode 🔥</span>
+            </div>
+
+            <div class="toggleRow">
+              <span class="toggleLabelMain">Glumă scurtă</span>
+              <label class="toggle">
+                <input type="checkbox" id="lengthToggle">
+                <span class="slider"></span>
+              </label>
+              <span class="toggleLabelRight">Glumă lungă</span>
+            </div>
+          </div>
+
+          <button id="roastBtn" class="btn">Roast Me 🔥</button>
+        </div>
+
+        <div id="resultArea" class="result hidden">
+          <div class="resultHeader">
+            <h3>Broaster says:</h3>
+            <div class="resultBtns">
+              <button id="copyBtn" class="mini">Copy</button>
+              <button id="tweetBtn" class="mini">Tweet</button>
+            </div>
+          </div>
+          <pre id="resultText" class="resultText"></pre>
+          <div id="meta" class="meta"></div>
+        </div>
+
+        <div id="loading" class="loading hidden">
+          <div class="loader"></div>
+          <div class="loadingText">PingRoasting... (nu te supăra prea tare)</div>
+        </div>
+
+        <div id="error" class="error hidden"></div>
+      </div>
+
+      <footer class="footer">
+        <small>Made by Pingu • PinguRoaster © 2025 — folosește-l cu responsabilitate</small>
+      </footer>
+    </section>
+  </main>
+
+  <script src="../js/app.js"></script>
+</body>
+</html>
